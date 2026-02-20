@@ -3,7 +3,7 @@ const port = 8080;
 
 const requestHandler = (request, response) => {
   console.log(request.url);
-  response.end('Hola Workshop - Desplegado en OpenShift con Docker Strategy');
+  response.end('Hola Workshop - Desplegado en OpenShift con Source Strategy');
 }
 
 const server = http.createServer(requestHandler);
